@@ -1,0 +1,1 @@
+![Logotipo do  INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO SUDESTE DE MINAS GERAIS, Campus Juiz de Fora](![Logotipo do  INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO SUDESTE DE MINAS GERAIS](https://www.ifsudestemg.edu.br/imagens/logos/juizdefora.png/@@images/5439e01c-550c-41f3-bcc5-399ca4d7e721.png))
