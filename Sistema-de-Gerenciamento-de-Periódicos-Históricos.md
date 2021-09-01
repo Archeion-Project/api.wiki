@@ -1,7 +1,9 @@
-O Sistema de Gerenciamento de Fichas Catalográficas (SGFC) do Archeion API permite que organizações disponibilizem fichas catalográficas relativas aos seus acervos documentais.
+O Sistema de Gerenciamento de Periódicos Históricos (SGPH) do Archeîon API permite que organizações disponibilizem fichas catalográficas relativas aos seus acervos documentais.
 
-As fichas catalográficas são uma porta de acesso ao acervo de uma instituição. São resultado do trabalho de arquivistas, bibliotcários, historiadores e pesquisadores independentes que, ao acharem um documento de interesse, registram, nas fichas, a descrição do documento e sua localização no acervo, além de anotações pessoais.
+O SGPH é controlado por um usuário administrador responsável por criar, editar e apagar periódicos. Para isso, ele contem um formulário de cadastro de periodicos que contém titulo, localização, sigla, forma física, idioma, descrição de fonte, imprenta, data de criação e data de termino.
 
-O SGFC é controlado por um usuário administrador responsável por criar, editar e apagar fichas catalográficas. Para isso, ele contem um formulário de cadastro de fichas catalográficas que contém assunto, pertencimento a fundo documental (estar relacionado a um periódico de uma hemeroteca do acervo, por exemplo), data relativa ao conteúdo da ficha, resumo, comentário, ligação (link) com documento/arquivo do acervo,   de texto com suporte à inclusão de links, imagens e documentos anexados ao corpo do texto das notícias.
+O SGPH é capaz de implementar, em banco de dados, arquivos de imagens armazenadas em drive. Seguindo um padrão pré-estabeledico de pastas subpastas e arquivos, o SGPH é capaz de migrar a estrutura de pastas para banco de dados, organizando o acervo em periódicos, ano, mes, dia e páginas, permitindo ao Archeîon API realizar buscas com filtros textuais e temporais.
 
-As fichas catalográficas, uma vez criadas pelos administraores, podem ser pesquisadas quanto a seu assunto, cometários e data.
+Caso seja do interesse da organização participante armazenar seu acervo digitalizado em nuvem (starages) o SGPH é capaz de fazer o upload deste acervo de forma integrada aos registros em bancos de dados. Assim, o Archeîon API pode integrar o instrumento de busca pelo usuário a um documento armazenado em storages.
+
+O SGPH possui ainda a habildade de realizar reconhecimento de caracteres (OCR) nos documentos que possuam uma legibilidade mínima para estas ferramentas. Uma vez reconhecido, usuários podem fazer pesquisas textuais no instrumentod ebusca e serem direcionados para a imagem que contém o texto.
