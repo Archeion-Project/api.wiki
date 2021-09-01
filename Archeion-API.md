@@ -3,7 +3,7 @@ O sistema está estruturado em blocos de funcionalidades independentes. Neste mo
 
 * [Sistema de Gerenciamento de Notícias](https://github.com/Archeion-Project/api/wiki/Sistema-de-Gerenciamento-de-Not%C3%ADcias)
 * [Sistema de Gerenciamento de Fichas Catalográficas](https://github.com/Archeion-Project/api/wiki/Sistema-de-Gerenciamento-de-Fichas-Catalogr%C3%A1ficas)
-* Sistema de Gerenciamento de Periódicos Históricos
+* [Sistema de Gerenciamento de Periódicos Históricos](https://github.com/Archeion-Project/api/wiki/Sistema-de-Gerenciamento-de-Peri%C3%B3dicos-Hist%C3%B3ricos)
 
 Archeion API possui suporte a múltiplas organizações. A API funciona de forma modular - cada organização possui uma home-page própria com interface dedicada. Cada organização implementada no Archeion adota os blocos que forem adequados à sua finalidade.
 
