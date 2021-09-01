@@ -9,7 +9,7 @@ Archeion API possui suporte a múltiplas organizações. A API funciona de forma
 
 No futuro, isso permitirá a formação de uma rede de instituições arquivístico-históricas que poderão disponibilizar seus acervos, permitindo pesquisas interinstitucionais com filtragem textual, temporal e geográfica.
 
-Os próximo blocos a ser implementados são o Sistema de Gereciamento de Acervo Documental e Sistema de Pesquisa Textual.
+Os próximo blocos a serem implementados são o Sistema de Gereciamento de Acervo Documental e Sistema de Pesquisa Textual.
 
 O Archeion API é desenvolvido no Campus Juiz de Fora do Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de
 Minas Gerais no âmbito do Projeto de extensão "Archeîon: sistema de gestão, em suporte digital, de acervos documentais do e para o Arquivo Histórico de Juiz de Fora."
