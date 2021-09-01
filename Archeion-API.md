@@ -2,7 +2,7 @@ Archeion API é um Sistema de Gerenciamento, em suporte digital, de Acervos Hist
 O sistema está estruturado em blocos de funcionalidades independentes. Neste momento o Archeion é composto por:
 
 * [Sistema de Gerenciamento de Notícias](https://github.com/Archeion-Project/api/wiki/Sistema-de-Gerenciamento-de-Not%C3%ADcias)
-* Sistema de Gerenciamento de Fichas Catalográficas
+* [Sistema de Gerenciamento de Fichas Catalográficas](https://github.com/Archeion-Project/api/wiki/Sistema-de-Gerenciamento-de-Fichas-Catalogr%C3%A1ficas)
 * Sistema de Gerenciamento de Periódicos Históricos
 
 Archeion API possui suporte a múltiplas organizações. A API funciona de forma modular - cada organização possui uma home-page própria com interface dedicada. Cada organização implementada no Archeion adota os blocos que forem adequados à sua finalidade.
